@@ -1,0 +1,7 @@
+websockets>=12.0
+# Vision (uncomment when starting the upper-body work)
+# opencv-python>=4.9
+# numpy>=1.26
+# Servo control (uncomment when wiring arms)
+# adafruit-circuitpython-pca9685>=3.4
+# adafruit-blinka>=8.0
